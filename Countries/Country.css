@@ -1,0 +1,14 @@
+.Country{
+    border: 2px solid green;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.btn{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: aquamarine;
+    font-size: medium;
+
+}
